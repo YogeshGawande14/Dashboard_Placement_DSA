@@ -1,26 +1,39 @@
-# Shamdashboard002
+# Amour Proprius — Placement, Study & DSA Command Center
 
-/skill:migrate-external-project Source: code archive. Migrate the attached project into Lovable.
+A personal full-stack study, technical preparation, and productivity dashboard designed for daily Data Structures & Algorithms (DSA) practice, spaced-repetition revision, core CS subject tracking, and private habit/expense management.
 
-This project was built with [Lovable](https://lovable.dev).
+## Key Features
 
-**Live app**: https://shamdashboard002.lovable.app
+- **DSA & Coding Progress:** Topic-wise problem tracker (Striver's A2Z DSA Sheet), code notes, and quick access to problem resources.
+- **Live Coding Streaks:** Automated tracking for daily **GitHub** commits and **LeetCode** problem-solving streaks with activity reminders.
+- **Study & Spaced-Repetition System:**
+  - Structured roadmaps and editable notes for **Java Full Stack Development** and **Core CS Subjects** (DBMS, Computer Networks, Operating Systems, OOP).
+  - Automated **24h, 48h, 3d, 5d, and 7d** spaced-repetition revision schedules with overdue alerts.
+  - Built-in **Pomodoro / Stopwatch** focus timers and custom time-window **To-Do reminders**.
+- **Communication & Mock Prep:** 70-day spoken English practice tracker and editable mock interview preparation logs.
+- **Multi-Profile Account Center:** Customizable profile name and avatar syncing across the dashboard with multi-profile switching.
+- **PIN-Protected Private Workspace:**
+  - **Expense Manager:** Daily expense logging, category analytics, and friend/flatmate split settlements.
+  - **Habit Tracker:** Daily habit streak rings, clean-streak counters, and a 30-day consistency heatmap.
 
-## Build with Lovable
+## Tech Stack
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/738e025f-ade9-4cdd-91fe-a32d11329864).
+- **Frontend:** React, TypeScript, Tailwind CSS, Framer Motion, Shadcn UI
+- **Routing & State:** TanStack Router, LocalStorage persistence, REST API integrations (GitHub & LeetCode)
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## Local Development
 
-## Development
+Make sure you have **Node.js** and **npm** installed on your system.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+```bash
+# Clone the repository
+git clone [https://github.com/YogeshGawande14/Dashboard_Placement_DSA.git](https://github.com/YogeshGawande14/Dashboard_Placement_DSA.git)
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+# Navigate into the project directory
+cd Dashboard_Placement_DSA
+
+# Install dependencies
+npm install
+
+# Start the development server
 npm run dev
-```
