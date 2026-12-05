@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796012422930,
+      "tag": "0000_create_user_data_sync",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796013014889,
+      "tag": "0001_restrict_user_data_grants",
+      "breakpoints": true
+    }
+  ]
+}

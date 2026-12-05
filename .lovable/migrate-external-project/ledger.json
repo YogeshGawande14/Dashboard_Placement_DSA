@@ -1,0 +1,16 @@
+[
+  {"capability":"code","source":"attached code archive","outcome":"migrate","status":"done","next_action":null},
+  {"capability":"schema: user_data","source":"old Lovable Cloud migration","outcome":"migrate","status":"done","next_action":null},
+  {"capability":"records","source":"old Lovable Cloud user_data","outcome":"migrate","status":"pending","next_action":"request sanitized user_data and user identity exports after preview"},
+  {"capability":"auth identities","source":"old Lovable Cloud Google sign-in","outcome":"migrate","status":"pending","next_action":"request the old user list with original IDs and email addresses; verify email ownership and map imported rows to new accounts"},
+  {"capability":"authorization","source":"old user_data RLS policies","outcome":"migrate","status":"done","next_action":null},
+  {"capability":"uploaded file bytes","source":"old live app media","outcome":"preserve","status":"done","next_action":null},
+  {"capability":"external providers","source":"Lovable AI transcription","outcome":"preserve","status":"done","next_action":null},
+  {"capability":"public endpoints","source":"POST /api/transcribe (authenticated)","outcome":"preserve","status":"done","next_action":null},
+  {"capability":"callbacks","source":"old Google sign-in callback","outcome":"replace","status":"pending","next_action":"verify Google sign-in through the new Lovable Cloud provider"},
+  {"capability":"webhooks","source":"archive inspection","outcome":"none detected","status":"verified","next_action":null},
+  {"capability":"schedules","source":"archive inspection","outcome":"none detected","status":"verified","next_action":null},
+  {"capability":"secrets","source":"platform-managed Lovable AI and excluded archive environment file","outcome":"preserve","status":"done","next_action":null},
+  {"capability":"cutover","source":"https://shamdashboard2.lovable.app","outcome":"pending","status":"pending","next_action":"keep the source app unchanged; confirm any URL cutover separately"},
+  {"capability":"verification","source":"migrated preview","outcome":"verify","status":"pending","next_action":"verify imported users and account mapping after receiving the old user export; cutover remains pending"}
+]
